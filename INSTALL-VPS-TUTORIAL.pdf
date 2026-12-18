@@ -1,0 +1,118 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 
+endobj
+6 0 obj
+1378
+endobj
+7 0 obj
+ >>
+endobj
+8 0 obj
+
+
+endobj
+9 0 obj
+stream
+endobj
+10 0 obj
+
+
+endobj
+11 0 obj
+BT
+/F1 18 Tf
+50 790 Td
+(GamePortalScript Free CMS VPS install guide) Tj
+0 -28 Td
+/F1 11 Tf
+(Use this guide for a fresh VPS install from zero.) Tj
+0 -15 Td
+(You need PHP 8+, a web server, MySQL or MariaDB, and HTTPS.) Tj
+0 -15 Td
+(Files needed in the site root:) Tj
+0 -15 Td
+(- install.php) Tj
+0 -15 Td
+(- free-cms.zip) Tj
+0 -15 Td
+(- database.sql) Tj
+0 -15 Td
+0 -10 Td
+(1. Upload the files to the web root.) Tj
+0 -15 Td
+(2. Create one empty database and user.) Tj
+0 -15 Td
+(3. Open https://your-domain.com/install.php) Tj
+0 -15 Td
+(4. Fill the DB details and admin account.) Tj
+0 -15 Td
+(5. Click Test connection and install.) Tj
+0 -15 Td
+(6. After success, log in at https://your-domain.com/login.) Tj
+0 -15 Td
+0 -10 Td
+(PRO note:) Tj
+0 -15 Td
+(Free installs with install.php only.) Tj
+0 -15 Td
+(PRO features come later from the dashboard with a valid license.) Tj
+0 -15 Td
+0 -10 Td
+(Autopost note:) Tj
+0 -15 Td
+(Autopost is enabled automatically during install.) Tj
+0 -15 Td
+(Use the Add Cron button only if you need to repair or refresh the link.) Tj
+0 -15 Td
+(If you save it manually, set the cron to run every 1 hour.) Tj
+0 -15 Td
+0 -10 Td
+(Account note:) Tj
+0 -15 Td
+(The admin account name follows the site title.) Tj
+0 -15 Td
+(The admin username can be generated from the current domain or subdomain.) Tj
+0 -15 Td
+ET
+endobj
+12 0 obj
+
+
+endobj
+13 0 obj
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000010 00000 n 
+0000000062 00000 n 
+0000000122 00000 n 
+0000000251 00000 n 
+0000000324 00000 n 
+0000000354 00000 n 
+0000000377 00000 n 
+0000000399 00000 n 
+0000000420 00000 n 
+0000000445 00000 n 
+0000000467 00000 n 
+0000001865 00000 n 
+0000001887 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1916
+%%EOF

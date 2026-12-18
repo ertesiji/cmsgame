@@ -1,0 +1,36 @@
+<header id="header" class="cg-header notranslate" translate="no">
+    <div class="cg-header__inner">
+        <button type="button" id="cg-menu-button" class="cg-iconbtn cg-header__menu" aria-label="Open menu" aria-controls="sidebar-menu" aria-expanded="false">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+
+        <div class="cg-header__side cg-header__side--start">
+        <a href="{{BASE}}/" class="cg-logo cg-logo--header" aria-label="{{SITE_NAME}} home">
+            <img src="{{BASE}}/templates/clover-green/image/clover-face.svg" alt="" width="42" height="42">
+            <span class="cg-logo__word cg-logo__a notranslate" translate="no">{{SITE_NAME}}</span>
+        </a>
+
+        <form class="cg-search" role="search" data-cg-search="">
+            <i class="fa-solid fa-magnifying-glass cg-search__icon" aria-hidden="true"></i>
+            <input type="search" id="Search-InArea-desktop" name="search_parameter" placeholder="Search for games or genres" autocomplete="off" aria-label="Search">
+            <div id="search-results-desktop" class="cg-search__results clover-search-results" role="region" aria-label="Game suggestions" aria-live="polite" hidden></div>
+        </form>
+        </div>
+        <a class="cg-random" aria-label="Random game" href="{{BASE}}/random"><i class="fa-solid fa-dice" aria-hidden="true"></i><span>Random game</span></a>
+
+        <div class="cg-header__side cg-header__side--end">
+        <nav class="cg-nav" aria-label="Main">
+            <a href="{{BASE}}/" class="cg-nav__link " title="Home"><i class="fa-solid fa-house" aria-hidden="true"></i><span class="cg-nav__label">Home</span></a>
+            <a href="{{BASE}}/categories" class="cg-nav__link " title="Categories"><i class="fa-solid fa-border-all" aria-hidden="true"></i><span class="cg-nav__label">Categories</span></a>
+            <a href="{{BASE}}/favorite-games" class="cg-nav__link " title="Favorites"><i class="fa-solid fa-heart" aria-hidden="true"></i><span class="cg-nav__label">Favorites</span></a>
+            <a href="{{BASE}}/faq" class="cg-nav__link cg-nav__link--section" title="FAQ"><i class="fa-solid fa-circle-question" aria-hidden="true"></i><span class="cg-nav__label">FAQ</span></a>
+        </nav>
+
+        {{ACCOUNT_LINKS}}
+        {{LANGUAGE_MENU}}
+        <button type="button" id="cg-search-button" class="cg-iconbtn cg-header__searchbtn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+        </div>
+    </div>
+</header>

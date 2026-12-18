@@ -1,0 +1,38 @@
+.demo-game-heart{position:absolute;top:6px;right:6px;z-index:55;box-sizing:border-box;display:grid;place-items:center;width:26px;height:26px;padding:0;border:0;border-radius:50%;background:#fff;color:#22354b;cursor:pointer;box-shadow:0 2px 8px #122b453d;line-height:1}
+.demo-game-heart--anchor{top:anchor(top);left:anchor(right);right:auto;transform:translate(calc(-100% - 6px),6px);position-visibility:anchors-visible}
+.demo-game-heart svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.demo-game-heart[aria-pressed=true]{color:#d92155}
+.demo-game-heart[aria-pressed=true] svg{fill:currentColor}
+.demo-game-heart:focus-visible{outline:2px solid #2679ca;outline-offset:2px}
+.demo-game-heart-host,.demo-favorites-list article{position:relative}
+.demo-game-heart-child{display:block;width:100%;height:100%}
+.demo-favorites-entry{display:block;width:max-content;margin:12px auto;padding:7px 14px;border-radius:15px;background:#fff;color:#183049!important;font:700 14px/1.4 system-ui,sans-serif}
+.demo-favorites-page{max-width:1050px;margin:30px auto;padding:24px;border-radius:18px;background:#fff;color:#183049;font:16px/1.45 system-ui,sans-serif}
+.demo-favorites-page h1{color:#183049;font:700 29px/1.25 system-ui,sans-serif;margin:0 0 18px}
+.demo-favorites-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:16px}
+.demo-favorites-list article{background:#edf3fa;border-radius:12px;overflow:hidden}
+.demo-favorites-list a{display:block;color:#183049!important;text-decoration:none;font-weight:700}
+.demo-favorites-list img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.demo-favorites-list span{display:block;padding:8px 10px}
+#demo-favorite-status{position:fixed;z-index:99999;bottom:24px;left:50%;transform:translateX(-50%);padding:8px 12px;border-radius:12px;background:#183049;color:#fff}
+
+@media (hover: hover) and (pointer: fine) {
+    .demo-game-heart {
+        opacity: 0;
+        pointer-events: none;
+    }
+    [data-favorite-decorated]:hover + .demo-game-heart,
+    [data-favorite-decorated]:focus-visible + .demo-game-heart,
+    .demo-game-heart:hover,
+    .demo-game-heart:focus-visible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+}
+
+.demo-game-heart--anchor {
+    --heart-size: clamp(24px, calc(min(anchor-size(width, 112px), anchor-size(height, 112px)) * .22), 34px);
+    width: var(--heart-size);
+    height: var(--heart-size);
+}
+.demo-game-heart svg { width: 54%; height: 54%; }

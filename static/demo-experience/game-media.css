@@ -1,0 +1,5 @@
+.gm-stage-preview {position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.gm-stage-video {display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.46);opacity:0;pointer-events:none}
+.gm-stage-video.is-playing {opacity:1}
+#gamePlay-content:has(.gm-stage-video.is-playing) > .backdrop-blur-lg {opacity:.24;backdrop-filter:none}
+#gamemonetize-walkthrough {display:block;width:100%;height:clamp(240px,50vw,480px);border:0;border-radius:8px}

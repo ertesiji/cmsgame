@@ -1,0 +1,336 @@
+/* Adapters for the original GameMonetize Poki template, not a new CMS. */
+*{box-sizing:border-box}html{min-height:100%}body.cg-body{margin:0;min-width:320px;font-size:14.5px;line-height:1.55}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #148b39;outline-offset:3px}button i{pointer-events:none}img{max-width:100%}[hidden]{display:none!important}.cg-main{padding-top:8px}.clover-main--wall .cg-wall{margin-left:calc(-1 * var(--cg-gutter) + 10px);margin-right:calc(-1 * var(--cg-gutter) + 10px)}.clover-main--wall>.cg-wall{margin-top:28px}.clover-list-heading{display:flex;gap:14px;align-items:center;margin:23px 0 18px}.clover-list-heading h1{font-size:28px;font-weight:800;line-height:1.3;color:var(--cg-ink);margin:0}.clover-count{background:#fff9;border-radius:20px;font-size:12px;font-weight:700;padding:4px 12px;color:var(--cg-muted)}.clover-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.clover-category{background:white;border:1px solid #dcebe2;border-radius:18px;overflow:hidden;box-shadow:var(--cg-card-shadow);transition:transform .18s,box-shadow .18s}.clover-category:hover{transform:translateY(-3px);box-shadow:var(--cg-card-shadow-hover)}.clover-category>img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.clover-category>div{display:flex;gap:12px;align-items:center;padding:10px 12px}.clover-category strong{display:block;color:var(--cg-ink);font-size:14px;font-weight:800}.clover-category small{font-size:12px;color:var(--cg-muted)}.clover-category-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:12px;background:#e5f7ec;color:#22a94b;font-size:22px}.clover-category:nth-child(3n+1) .clover-category-icon{background:#f3e9fd;color:#a855f7}.clover-category:nth-child(3n+2) .clover-category-icon{background:#fee8ec;color:#ee596f}.clover-arrow{margin-left:auto;color:#6b7280;font-size:24px}.clover-editorial{background:#fff;border:1px solid #dcebe2;border-radius:22px;padding:28px 24px;margin:24px 0;box-shadow:var(--cg-card-shadow);color:#334155}.clover-editorial h1,.clover-editorial h2,.clover-editorial h3{color:#1e2a44;font-weight:800;line-height:1.3;margin:0 0 16px}.clover-editorial h1{font-size:34px}.clover-editorial h2{font-size:26px;margin-top:24px}.clover-editorial h2:first-child{margin-top:0}.clover-editorial p{margin:0 0 16px;line-height:1.75}.clover-editorial a,.cg-doc a{color:#228d48!important;font-weight:600}.clover-top-games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 32px;padding-left:24px}.cg-browse{margin-top:40px}.cg-browse .clover-category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.clover-game-layout{display:grid;grid-template-columns:minmax(0,3fr) minmax(220px,1.08fr);gap:16px;margin-top:18px}.clover-game-main{min-width:0}.clover-player-card{background:white;border-radius:22px;overflow:hidden;box-shadow:var(--cg-card-shadow)}.clover-player{aspect-ratio:16/9;position:relative;background:#081a16;isolation:isolate;min-width:0}.clover-player-bg{position:absolute;inset:0;background-image:linear-gradient(#001a18dd,#00100ed9),var(--game-cover);background-size:cover;background-position:center;z-index:-1}.clover-launch{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:20px;padding:22px}.clover-launch img{width:192px;height:144px;object-fit:cover;border-radius:14px}.clover-launch h1{margin:0;color:#fff;font-size:24px;font-weight:800;text-align:center}.clover-play,.clover-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;background:#22a94b;color:#fff!important;font-weight:800;padding:12px 26px;border-radius:999px;box-shadow:0 5px 20px #22a94b40;text-decoration:none}.clover-play{font-size:21px;padding:12px 32px}.clover-player iframe{width:100%;height:100%;border:0;display:block;background:#0b1514}.clover-player:fullscreen{aspect-ratio:auto;height:100vh;width:100vw}.clover-toolbar{display:flex;align-items:center;gap:10px;padding:6px 14px;font-size:12px;min-height:46px}.clover-toolbar>img{border-radius:6px;object-fit:cover}.clover-toolbar-name{font-size:14px;margin-right:auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.clover-toolbar button{white-space:nowrap;border:0;background:transparent;color:#475569;border-radius:7px;padding:4px}.clover-toolbar button i{font-size:16px}.clover-toolbar .clover-fullscreen{background:#22a94b;color:#fff;border-radius:999px;font-size:11px;font-weight:800;padding:7px 10px}.clover-plays{font-size:11px;white-space:nowrap}.clover-game-rail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:8px;overflow:hidden;max-height:1500px}.clover-game-rail .cg-tile{aspect-ratio:4/3}.clover-info-table{width:100%;border-collapse:collapse}.clover-info-table th,.clover-info-table td{text-align:left;padding:12px 0;border-bottom:1px solid #edf2ef;vertical-align:top}.clover-info-table th{width:160px;color:#64748b;font-weight:600}.clover-pills{display:flex;gap:10px;flex-wrap:wrap}.clover-pills a{border:1px solid #dcebe2;padding:7px 12px;border-radius:20px;background:#f5faf7;font-size:12px}.clover-breadcrumb{color:#6b7280;font-size:12px;margin-bottom:12px}.clover-editorial details{border:1px solid #dcebe2;border-radius:14px;padding:16px;margin:10px 0}.clover-editorial summary{font-weight:700;color:#1e2a44;cursor:pointer}.clover-editorial details p{margin:12px 0 0}.clover-support-hero{text-align:center;border:1px solid #ffffff88;background:#e4fcf1b3;border-radius:24px;padding:28px 24px;margin:16px 0}.clover-support-hero h1{font-family:Nunito,Inter,sans-serif!important;font-size:50px;line-height:1.2;font-weight:800;color:#142849;margin:0 0 10px}.clover-support-hero p{font-size:16px;color:#52657b;margin:0}.clover-faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.clover-faq-card{display:flex;align-items:center;gap:18px;border:1px solid #dcebe2;background:#fff;border-radius:18px;padding:16px 22px;min-height:96px;box-shadow:var(--cg-card-shadow)}.clover-faq-card>span{display:grid;place-items:center;width:48px;height:48px;flex-shrink:0;border-radius:50%;background:#e4f5eb;color:#2f5a4b;font-size:26px;font-weight:700}.clover-faq-card h2{font-size:16px;font-weight:800;line-height:1.3;color:#1e2a44;margin:0 0 5px}.clover-faq-card p{font-size:14px;line-height:1.4;color:#6b7280;margin:0}.clover-faq-card b{margin-left:auto;font-size:23px;color:#1e2a44}.clover-tags-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.clover-tag-card{display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,#187d37,#259e47);color:#fff!important;padding:24px 16px;border-radius:16px;box-shadow:var(--cg-card-shadow);min-height:100px;flex-wrap:wrap}.clover-tag-card>span{font-size:28px;color:#fae077}.clover-tag-card small{width:100%;opacity:.8}.clover-auth{max-width:520px;margin:28px auto;padding:30px}.clover-auth .form-header{display:none}.clover-auth .gamemonetize-main,.clover-auth .gamemonetize-door,.clover-auth .gamemonetize-door-container{width:100%;padding:0;background:transparent;border:0}.clover-auth input:not([type=checkbox]){width:100%;border:1px solid #dcebe2;border-radius:12px;padding:12px 14px;background:#f7faf8;margin:7px 0;color:#1e2a44}.clover-auth input[type=submit]{background:#22a94b;color:#fff;font-weight:800;cursor:pointer}.clover-auth .vByg5{padding:0}.clover-mobile-menu{position:fixed;top:80px;left:14px;right:14px;z-index:1100;background:#fff;border-radius:18px;box-shadow:0 20px 60px #123e3633;padding:16px;max-height:75vh;overflow:auto}.clover-mobile-menu a{display:block;padding:10px 14px;border-radius:10px;color:#1e2a44!important;font-weight:700}.clover-mobile-menu a:hover{background:#e9f8ee}.cg-toast.clover-toast-visible{display:block;opacity:1;transform:translate(-50%,0)}#clover-report{border:0;border-radius:22px;max-width:440px;width:90%;padding:28px;color:#1e2a44;box-shadow:0 20px 80px #001a1855}#clover-report::backdrop{background:#001a1877}#clover-report select{display:block;width:100%;padding:10px;border-radius:10px;border:1px solid #dcebe2;margin:10px 0}#clover-report button{border:0;padding:10px 16px;border-radius:20px}.cg-search__results a{display:block;padding:12px}.cg-search__results{z-index:2000}.clover-game-main>.clover-editorial{margin:10px 0 0}
+@media(min-width:1200px){.clover-main--wall .cg-wall__grid{--cg-wall-cols:12}}
+@media(min-width:1600px){.clover-main--wall .cg-wall__grid{--cg-wall-cols:14}}
+@media(max-width:1000px){.clover-category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.clover-game-layout{grid-template-columns:minmax(0,1fr) 210px}.clover-toolbar-name{max-width:160px}.clover-plays{display:none}.clover-toolbar{gap:7px}.clover-tags-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){.clover-category-grid,.cg-browse .clover-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.clover-game-layout{display:block}.clover-game-rail{grid-template-columns:repeat(4,minmax(0,1fr));max-height:230px;margin-top:14px}.clover-game-rail .cg-tile:nth-child(n+9){display:none}.clover-main--wall .cg-wall__grid{--cg-wall-cols:6}.clover-tags-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.clover-faq-grid{grid-template-columns:1fr}.clover-support-hero h1{font-size:40px}.clover-editorial{padding:24px 20px}.clover-editorial h1{font-size:28px}.clover-editorial h2{font-size:23px}.clover-list-heading h1{font-size:25px}.clover-launch{gap:12px}.clover-launch img{width:132px;height:99px}.clover-launch h1{font-size:21px}.clover-play{padding:9px 24px;font-size:18px}.clover-toolbar{flex-wrap:wrap}.clover-toolbar-name{max-width:none}.clover-toolbar .clover-fullscreen{margin-left:auto}}
+@media(max-width:480px){.clover-main--wall .cg-wall__grid{--cg-wall-cols:4}.clover-main--wall .cg-wall{margin-left:calc(-1 * var(--cg-gutter) + 8px);margin-right:calc(-1 * var(--cg-gutter) + 8px)}.clover-list-heading{flex-wrap:wrap;gap:8px}.clover-top-games{grid-template-columns:1fr}.clover-tags-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.clover-category>div{gap:7px;padding:10px}.clover-category strong{font-size:12px}.clover-category-icon{width:28px;height:28px;font-size:18px}.clover-toolbar-name{font-size:12px;max-width:170px}.clover-launch img{width:100px;height:75px}.clover-launch h1{font-size:18px}.clover-launch{gap:9px}.clover-play{font-size:16px;padding:8px 22px}.clover-info-table th{width:100px}.clover-faq-card{padding:16px;gap:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+.clover-pagination{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin:24px 0;color:#1e2a44;font-weight:700;font-size:13px}.clover-pagination .clover-button{font-size:14px;padding:9px 20px}
+@media(max-width:420px){.cg-logo--header .cg-logo__word{font-size:22px}.cg-header__inner{gap:6px;padding-left:8px;padding-right:8px}.cg-logo--header{gap:6px}.cg-header__menu,.cg-header__searchbtn{flex-shrink:0}}
+
+.clover-language {
+  position: relative;
+  flex: 0 0 auto;
+  z-index: 1200;
+  color: #173d2a;
+}
+.clover-language summary {
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #bad8c5;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  line-height: 1.2;
+  white-space: nowrap;
+  font-weight: 700;
+}
+.clover-language nav {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 180px;
+  max-height: min(62vh, 420px);
+  overflow: auto;
+  padding: 6px;
+  border-radius: 14px;
+  border: 1px solid #bad8c5;
+  background: #fff;
+  box-shadow: 0 10px 24px #173d2a24;
+}
+.clover-language nav button {display:block;width:100%;text-align:start;padding:6px 12px;border:0;background:none;border-radius:8px;color:inherit}
+.clover-language nav button:hover,.clover-language nav button[aria-pressed="true"] {background:#e9f8ee}
+.clover-language nav small {display:block;padding:6px 12px}
+#clover-google-translate {position:absolute;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+.cg-logo__word {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+@media(max-width:480px) {.cg-header__inner .cg-logo__word {max-width:132px}}
+.clover-discovery-links {display:flex;flex-wrap:wrap;gap:16px;margin-top:18px}
+.clover-discovery-links a {color:#17663a;font-weight:700}
+.clover-more-games {margin-top:24px}
+.clover-more-games h2 {font-size:22px;margin:0 0 12px}
+
+.clover-auth fieldset { border:0; padding:0; margin:0; min-width:0; }
+
+.clover-language summary::-webkit-details-marker {display:none}
+.clover-language summary::after {content:"⌄";font-size:.85em}
+.cg-browse .clover-category {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  min-height: 68px;
+  padding-right: 10px;
+}
+.cg-browse .clover-category > img {
+  width: 65px;
+  height: 48px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+.cg-browse .clover-category > div {flex:1;min-width:0}
+.cg-home-seo .clover-top-games {grid-template-columns:1fr;gap:0}
+.cg-home-seo .clover-top-games li {border-bottom:1px solid #e5eee8;padding:5px 0}
+@media(max-width:760px) {
+  .clover-language-label {display:none}
+  .clover-language summary {gap:3px;padding:6px 8px}
+}
+@media(max-width:420px) {
+  .cg-browse .clover-category > img {display:none}
+}
+@media(max-width:480px) {
+  .cg-header__inner > .cg-random {display:none}
+}
+@media(max-width:360px) {
+  .cg-header__inner .cg-logo--header img {width:26px;height:26px}
+  .cg-header__inner .cg-logo--header .cg-logo__word {font-size:16px}
+}
+
+.cg-header .clover-language-label {
+  display:inline-block;
+  width:5.4em;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.cg-header .cg-logo__word {max-width:clamp(132px,18vw,300px)}
+.clover-search-results:not([hidden]) {
+  display:block;
+  width:max(100%, min(320px, calc(100vw - 40px)));
+  max-height:min(60vh, 430px);
+  overflow:auto;
+  padding:6px;
+  border-radius:14px;
+  background:#fff;
+  border:1px solid #bad8c5;
+  box-shadow:0 12px 24px #173d2a33;
+}
+.clover-search-results a {display:flex;align-items:center;gap:10px;padding:6px 8px;color:#183746;border-radius:8px}
+.clover-search-results a:hover,.clover-search-results a:focus-visible {background:#eaf7ef}
+.clover-search-results img {width:42px;height:34px;object-fit:cover;border-radius:6px}
+.clover-search-results p {margin:8px;color:#395562}
+.clover-search-results .clover-search-all {font-weight:700;padding:8px;color:#17663a}
+.clover-browse-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.clover-browse-card {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto auto;
+  align-items:center;
+  gap:9px;
+  padding:10px;
+  border:1px solid #9ddabb;
+  border-radius:14px;
+  background:#f5fcf8;
+  color:#234c38;
+}
+.clover-browse-card:hover {background:#e6f6eb}
+.clover-browse-icon {display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#daefe2;color:#17663a}
+.clover-browse-copy strong,.clover-browse-copy small {display:block;line-height:1.35}
+.clover-browse-copy small {color:#486355}
+.clover-browse-previews {display:flex;gap:4px}
+.clover-browse-previews img {width:clamp(24px,3vw,56px);height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:5px}
+.clover-related-browse {display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 20px}
+.clover-related-browse a {display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid #c0dfcc;border-radius:12px;background:#fff;color:#254b39;font-weight:700}
+.clover-related-browse i {display:grid;place-items:center;width:27px;height:27px;border-radius:50%;color:#187249;background:#e5f5ec}
+.clover-related-browse a:hover {background:#e8f7ef}
+@media(max-width:1050px){.clover-browse-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.cg-header .clover-language-label {display:none}}
+#header .cg-search.clover-search-open {
+    display:flex!important;
+    position:absolute;
+    top:calc(100% + 6px);
+    left:12px;
+    right:12px;
+    width:auto;
+    background:#fff;
+    z-index:10;
+  }
+@media(max-width:590px){.clover-browse-grid{grid-template-columns:1fr}}
+
+.clover-game-description {overflow-wrap:anywhere;margin:0 0 16px;line-height:1.75}
+.clover-game-description a {text-decoration:underline}
+#header .cg-logo--header .cg-logo__word {
+  white-space:normal;
+  text-wrap:balance;
+  overflow-wrap:anywhere;
+  overflow:visible;
+  line-height:.98;
+  max-width:150px;
+  font-size:clamp(15px,1.9vw,28px);
+}
+@media(min-width:1280px) {
+  #header .cg-header__inner {grid-template-columns:minmax(0,1fr) auto max-content;gap:14px}
+  #header .cg-header__side {gap:12px}
+  #header .cg-header__side--start {min-width:0}
+  #header .cg-header__side--start .cg-search:not(.clover-search-open) {min-width:0;max-width:400px}
+  #header .cg-logo--header .cg-logo__word {max-width:clamp(150px,14vw,245px)}
+}
+@media(max-width:480px) {
+  #header .cg-logo--header .cg-logo__word {max-width:132px;font-size:19px}
+}
+@media(max-width:360px) {
+  #header .cg-logo--header .cg-logo__word {max-width:110px;font-size:16px}
+}
+@media(min-width:1280px) and (max-width:1535px) {
+  #header .cg-header__inner {gap:10px}
+  #header .cg-header__side {gap:9px}
+  #header .clover-language-label {display:none}
+  #header .cg-nav .cg-signup {white-space:nowrap}
+}
+@media(min-width:1280px) and (max-width:1365px) {
+  #header .cg-random span {display:none}
+  #header .cg-logo--header .cg-logo__word {max-width:145px;font-size:20px}
+}
+
+.clover-language .clover-language-flag {
+  display:block;
+  width:22px;
+  height:22px;
+  flex:0 0 22px;
+  border-radius:50%;
+  object-fit:cover;
+  border:1px solid #cedbd5;
+}
+.clover-language nav button {display:flex;align-items:center;gap:9px}
+.clover-language nav button[aria-pressed="true"]::after {content:"✓";margin-left:auto;color:#187249;font-weight:800}
+
+.cg-tile__link .clover-hover-video {
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  pointer-events:none;opacity:0;border-radius:inherit;
+}
+.cg-tile__link .clover-hover-video.is-playing {opacity:1}
+.cg-tile__link .cg-tile__title {z-index:1}
+
+.clover-tag-art { display:inline-flex; flex:none; }
+.clover-tag-art img, .clover-related-browse a > img { object-fit:cover; border-radius:8px; }
+.clover-related-browse a > img { width:27px; height:27px; }
+
+body[data-route="game"] .clover-game-layout {grid-template-columns:minmax(0,1fr) minmax(190px,23%);gap:14px;margin-top:10px}
+body[data-route="game"] .clover-player:not(:fullscreen) {aspect-ratio:2.35/1}
+.clover-stage-still {width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none}
+.clover-stage-still.is-ready {opacity:.38}
+.clover-player-bg:has(.clover-stage-still.is-ready) {background:#091a16}
+.clover-game-preview {margin:12px 0 0;padding:20px}
+.clover-game-preview h2 {margin:0 0 10px}
+.clover-game-preview h2 i {color:#187249;margin-right:5px}
+.clover-game-preview video {display:block;width:100%;aspect-ratio:1.95/1;object-fit:contain;background:#10211c;border-radius:11px}
+body[data-route="game"] .clover-more-games {margin-top:16px}
+body[data-route="game"] .clover-more-games .cg-wall {width:100%;margin:0}
+.clover-game-details-header {display:flex;align-items:center;gap:15px;margin-bottom:16px}
+.clover-game-details-header img {object-fit:cover;border-radius:10px;flex:none}
+.clover-game-details-header h2 {margin:2px 0 0}
+@media(max-width:760px) {
+  body[data-route="game"] .clover-player:not(:fullscreen) {aspect-ratio:16/9}
+  .clover-game-preview {padding:14px}
+  .clover-game-preview video {aspect-ratio:16/9}
+}
+
+#header .cg-signin {flex:none;width:auto;margin:0;padding-inline:12px}
+@media(max-width:600px) {
+    #header .cg-signin {width:34px;height:34px;padding:0;justify-content:center}
+    #header .cg-signin .cg-account-label {display:none}
+}
+
+.clover-preview-media {position:relative;overflow:hidden;border-radius:11px}
+.clover-preview-media .clover-preview-start {position:absolute;top:50%;left:50%;translate:-50% -50%;z-index:2;white-space:nowrap}
+.clover-preview-ad {position:absolute;inset:0;z-index:1;background:#10211c}
+.clover-preview-status {position:absolute;top:50%;left:50%;translate:-50% -50%;z-index:2;color:#fff;pointer-events:none}
+.clover-preview-media [hidden] {display:none!important}
+
+.clover-game-details {
+    padding: clamp(18px, 3vw, 40px);
+}
+.clover-game-details .clover-details-intro {
+    display: grid;
+    grid-template-columns: clamp(132px, 14vw, 184px) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(18px, 3vw, 36px);
+    padding-bottom: clamp(20px, 3vw, 38px);
+    border-bottom: 1px solid #dcebe3;
+}
+.clover-game-details .clover-details-cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px #1a533221;
+}
+.clover-game-details .clover-details-copy { min-width: 0; overflow-wrap: anywhere; }
+.clover-game-details .clover-details-copy h2 {
+    font-size: clamp(28px, 3.25vw, 46px);
+    line-height: 1.1;
+    margin: 7px 0 10px;
+}
+.clover-game-details .clover-details-crumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px 9px;
+    font-size: .84rem;
+    color: #546879;
+}
+.clover-game-details .clover-details-crumb a { color: #176746; font-weight: 700; }
+.clover-game-details .clover-game-description { max-width: 76ch; margin-bottom: 14px; }
+.clover-game-details .clover-game-description > :first-child { margin-top: 0; }
+.clover-game-details .clover-details-play { display: inline-flex; align-items: center; gap: 8px; }
+.clover-game-details .clover-details-section { margin-top: clamp(21px, 3vw, 34px); }
+.clover-game-details .clover-details-section h2 { margin: 0 0 12px; font-size: clamp(22px, 2vw, 30px); }
+.clover-game-details .clover-details-facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    padding: 1px;
+    margin: 0;
+    border-radius: 16px;
+    background: #dcebe3;
+    overflow: hidden;
+}
+.clover-game-details .clover-detail-fact { min-width: 0; padding: 14px 16px; background: #f4faf6; }
+.clover-game-details .clover-detail-fact dt { font-weight: 750; color: #203a2d; }
+.clover-game-details .clover-detail-fact dt i {
+    display: inline-grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    margin-right: 5px;
+    border-radius: 50%;
+    background: #dbefe3;
+    color: #126640;
+    font-size: 12px;
+}
+.clover-game-details .clover-detail-fact dd { margin: 5px 0 0; overflow-wrap: anywhere; }
+.clover-game-details .clover-detail-fact--tags { grid-column: 1 / -1; }
+.clover-game-details .clover-detail-tags,
+.clover-game-details .clover-detail-categories { display: flex; flex-wrap: wrap; gap: 7px; }
+.clover-game-details .clover-detail-categories { margin: 0; padding: 0; list-style: none; }
+.clover-game-details .clover-detail-tags a,
+.clover-game-details .clover-detail-categories a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 10px;
+    border: 1px solid #cbe5d5;
+    border-radius: 8px;
+    background: #fff;
+    color: #185d40;
+    font-weight: 700;
+}
+.clover-game-details .clover-detail-categories a span { color: #36576a; font-size: .83em; }
+.clover-game-details .clover-details-section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    column-gap: 12px;
+    margin-bottom: 10px;
+}
+.clover-game-details .clover-details-section-head h2 { margin-bottom: 0; }
+.clover-game-details .clover-details-section-head a { color: #176746; font-weight: 700; }
+.clover-game-details .clover-details-faq details { margin: 0 0 6px; }
+.clover-game-details .clover-details-faq summary { cursor: pointer; overflow-wrap: anywhere; }
+@media(max-width:600px) {
+    .clover-game-details .clover-details-intro { grid-template-columns: 1fr; gap: 14px; }
+    .clover-game-details .clover-details-cover { width: min(42%, 150px); }
+    .clover-game-details .clover-details-facts { grid-template-columns: 1fr; }
+}

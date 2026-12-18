@@ -1,0 +1,35 @@
+<header id="header" class="cg-header notranslate" translate="no">
+    <div class="cg-header__inner">
+        <button type="button" id="cg-menu-button" class="cg-iconbtn cg-header__menu" aria-label="Open menu" aria-controls="sidebar-menu" aria-expanded="false">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+
+        <div class="cg-header__side cg-header__side--start">
+        <a href="{{BASE}}/" class="cg-logo cg-logo--header" aria-label="{{SITE_NAME}} home">
+            <img src="{{BASE}}/templates/splashy/image/splashy.png" alt="" width="40" height="40">
+            <span class="splashy-wordmark" aria-hidden="true"><span>S</span><span>p</span><span>l</span><span>a</span><span>s</span><span>h</span><span>y</span></span>
+        </a>
+
+        <form class="cg-search" action="{{BASE}}/search" method="get" role="search" aria-label="Quick search" data-cg-search="">
+            <a class="cg-search__icon" href="{{BASE}}/search" aria-label="Open search page"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></a>
+            <input type="search" id="Search-InArea-desktop" name="q" placeholder="Search for games or genres" autocomplete="off" aria-label="Search">
+            <div id="search-results-desktop" class="cg-search__results clover-search-results" role="region" aria-label="Game suggestions" aria-live="polite" hidden></div>
+        </form>
+        </div>
+
+        <div class="cg-header__side cg-header__side--end">
+        <nav class="cg-nav splashy-nav" aria-label="Main">
+            <a href="{{BASE}}/new-games" class="cg-nav__link splashy-nav__new" aria-label="New Games"><i class="fa-solid fa-bolt" aria-hidden="true"></i><span class="cg-nav__label">New</span></a>
+            <a href="{{BASE}}/categories" class="cg-nav__link splashy-nav__categories" aria-label="Categories"><i class="fa-solid fa-grip" aria-hidden="true"></i><span class="cg-nav__label">Categories</span></a>
+            <a href="{{BASE}}/mobile-games" class="cg-nav__link splashy-nav__mobile" aria-label="Mobile Games"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i><span class="cg-nav__label">Mobile</span></a>
+            <a href="{{BASE}}/favorite-games" class="cg-nav__link splashy-nav__saved" aria-label="My games"><i class="fa-solid fa-heart" aria-hidden="true"></i><span class="cg-nav__label">My games</span></a>
+        </nav>
+
+        {{ACCOUNT_LINKS}}
+        {{LANGUAGE_MENU}}
+        <a href="{{BASE}}/search" id="cg-search-button" class="cg-iconbtn cg-header__searchbtn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </a>
+        </div>
+    </div>
+</header>
